@@ -1,0 +1,16 @@
+name = "aeropolis-stock-api"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+
+[vars]
+APP_ORIGIN = "https://andriybdg.github.io"
+APP_REDIRECT_URL = "https://andriybdg.github.io/aeropolis-stock/"
+GITHUB_OWNER = "andriybdg"
+GITHUB_REPOSITORY = "aeropolis-stock"
+GITHUB_BRANCH = "main"
+GITHUB_DATA_PATH = "data/units.json"
+GITHUB_APP_CLIENT_ID = "REPLACE_WITH_GITHUB_APP_CLIENT_ID"
+
+[[kv_namespaces]]
+binding = "AUTO_PUSH_SESSIONS"
+id = "REPLACE_WITH_CLOUDFLARE_KV_NAMESPACE_ID"
